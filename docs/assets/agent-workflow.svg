@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="2500" height="1400" viewBox="0 0 2500 1400" role="img" aria-labelledby="title desc">
   <title id="title">How the research workflow works and where its files live</title>
-  <desc id="desc">A two-part diagram. On the left, Scout, Researcher, Writer, controller checks, publication, and the Correcter feedback loop into the next run. On the right, the public workflow code is located under agent-workflow-demo, while the working Paper, per-run Agent-Outputs, and saved AI-Versions remain local and gitignored.</desc>
+  <desc id="desc">A two-part diagram. On the left, Researcher, Researcher-2, Writer, controller checks, publication, and the Correcter feedback loop into the next run. On the right, the public workflow code is located under agent-workflow-demo, while the working Paper, per-run Agent-Outputs, and saved AI-Versions remain local and gitignored.</desc>
   <defs>
     <marker id="arrow-ink" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto">
       <path d="M1 1 L11 6 L1 11" fill="none" stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -41,7 +41,7 @@
   <text class="kicker" x="62" y="68">MY RESEARCH WORKFLOW</text>
   <text class="heading" x="60" y="124">How I use research agents</text>
   <text class="subhead" x="62" y="166">I set the direction; the agents help me find sources, improve drafts, and follow up.</text>
-  <text class="inputNote" x="62" y="252">I set the research question. Optional notes go to the Researcher.</text>
+  <text class="inputNote" x="62" y="252">I set the research question. Optional notes go to Researcher-2.</text>
 
   <!-- Connectors are behind the cards. Solid arrows stay within one run. -->
   <g fill="none" stroke="#263238" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
@@ -64,37 +64,37 @@
     <path d="M550 616 L560 604 L570 616" stroke-dasharray="none"/>
   </g>
 
-  <!-- A-Scout -->
+  <!-- A-Researcher -->
   <g>
-    <rect class="card" x="60" y="300" width="294" height="304" rx="23" fill="#F4E5BB"/>
-    <circle cx="96" cy="337" r="20" fill="#D89A2B" stroke="#263238" stroke-width="2"/>
+    <rect class="card" x="60" y="300" width="294" height="304" rx="23" fill="#DCECE5"/>
+    <circle cx="96" cy="337" r="20" fill="#2A9D8F" stroke="#263238" stroke-width="2"/>
     <text class="num" x="96" y="337">1</text>
     <circle cx="297" cy="340" r="18" class="lineIcon"/>
     <path d="M310 353 L329 372" class="lineIcon"/>
-    <text class="cardTitle" x="84" y="402">A-Scout</text>
-    <text class="cardBody" x="84" y="448">Finds relevant papers</text>
-    <text class="cardBody" x="84" y="480">Checks the source details</text>
-    <text class="cardBody" x="84" y="512">Makes sure the PDFs open</text>
-    <text class="cardBody" x="84" y="544">Keeps a reading list</text>
-    <path d="M84 564 C136 559 203 568 329 562" fill="none" stroke="#C39135" stroke-width="3" stroke-linecap="round"/>
+    <text class="cardTitle" x="84" y="402">A-Researcher</text>
+    <text class="cardBody" x="84" y="448">Develops research ideas</text>
+    <text class="cardBody" x="84" y="480">from evidence and leads</text>
+    <text class="cardBody" x="84" y="512">Suggests focused proposals</text>
+    <text class="cardBody" x="84" y="544">With impact maps</text>
+    <path d="M84 564 C136 559 203 568 329 562" fill="none" stroke="#2A9D8F" stroke-width="3" stroke-linecap="round"/>
   </g>
 
-  <!-- A-Researcher -->
+  <!-- A-Researcher-2 -->
   <g>
-    <rect class="card" x="410" y="300" width="294" height="304" rx="23" fill="#DCECE5"/>
-    <circle cx="446" cy="337" r="20" fill="#2A9D8F" stroke="#263238" stroke-width="2"/>
+    <rect class="card" x="410" y="300" width="294" height="304" rx="23" fill="#F4D3B4"/>
+    <circle cx="446" cy="337" r="20" fill="#D89A2B" stroke="#263238" stroke-width="2"/>
     <text class="num" x="446" y="337">2</text>
     <path d="M642 322 Q660 319 676 327 L676 359 Q659 352 642 360 Z M642 322 Q624 319 608 327 L608 359 Q625 352 642 360 Z" class="lineIcon"/>
     <path d="M642 323 L642 359" class="lineIcon"/>
-    <text class="cardTitle" x="434" y="402">A-Researcher</text>
-    <text class="cardBody" x="434" y="448">Reads the paper and</text>
-    <text class="cardBody" x="434" y="480">the checked source list</text>
-    <text class="cardBody" x="434" y="512">Suggests fixes and ideas</text>
-    <text class="cardBody" x="434" y="544">No novelty filter</text>
-    <path d="M434 564 C500 559 612 568 680 562" fill="none" stroke="#2A9D8F" stroke-width="3" stroke-linecap="round"/>
+    <text class="cardTitle" x="434" y="402">A-Researcher-2</text>
+    <text class="cardBody" x="434" y="448">Independent verification</text>
+    <text class="cardBody" x="434" y="480">of research logic</text>
+    <text class="cardBody" x="434" y="512">Checks consistency and</text>
+    <text class="cardBody" x="434" y="544">cross-references</text>
+    <path d="M434 564 C500 559 612 568 680 562" fill="none" stroke="#D89A2B" stroke-width="3" stroke-linecap="round"/>
   </g>
 
-  <!-- A-Writer -->
+  <!-- A-Writer (now step 3) -->
   <g>
     <rect class="card" x="760" y="300" width="294" height="304" rx="23" fill="#F6DDD3"/>
     <circle cx="796" cy="337" r="20" fill="#E76F51" stroke="#263238" stroke-width="2"/>
@@ -109,7 +109,7 @@
     <path d="M784 564 C840 559 920 568 1029 562" fill="none" stroke="#D46A4D" stroke-width="3" stroke-linecap="round"/>
   </g>
 
-  <!-- Trusted controller checks and builds. -->
+  <!-- Trusted controller checks and builds (now step 4). -->
   <g>
     <path d="M1324 319 L1349 328 L1346 350 Q1342 366 1324 375 Q1306 366 1302 350 L1299 328 Z" class="lineIcon"/>
     <path d="M1312 346 L1321 355 L1338 337" class="lineIcon"/>
@@ -195,8 +195,8 @@
   <text class="treeDesc" x="1735" y="634">Runs agents and builds in isolation</text>
 
   <path d="M1703 660 L1722 660" class="treeLine"/>
-  <text class="treePath" x="1735" y="667">paper_workflow/scout_retrieval.py</text>
-  <text class="treeDesc" x="1735" y="693">Finds sources and checks the details</text>
+  <text class="treePath" x="1735" y="667">paper_workflow/verification_check.py</text>
+  <text class="treeDesc" x="1735" y="693">Runs Researcher-2 verification checks</text>
 
   <path d="M1703 719 L1722 719" class="treeLine"/>
   <text class="treePath" x="1735" y="726">paper_workflow/tests/</text>
